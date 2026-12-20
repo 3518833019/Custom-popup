@@ -23,4 +23,4 @@
 
 在第2版中，点击关闭按钮会向父窗口发送“Close the window”信息。
 
-请使用 https://3518833019.github.io/Custom-popup/自制弹窗.html 来内嵌网页或打开。
+请使用 https://3518833019.github.io/Custom-popup/自制弹窗.html 或 https://3518833019.github.io/Custom-popup/自制弹窗2.html 来内嵌网页或打开。
